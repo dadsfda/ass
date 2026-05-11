@@ -1,0 +1,123 @@
+.panel {
+  padding: 16px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #dce5f6;
+  box-shadow: 0 18px 36px rgba(42, 70, 130, 0.08);
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.header p {
+  margin: 6px 0 0;
+  color: #6a7d96;
+  line-height: 1.4;
+  font-size: 0.92rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 84px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.primaryCard {
+  margin-top: 14px;
+  padding: 14px 15px;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #f8fbff, #f2f6ff);
+  border: 1px solid #e3ebf8;
+}
+
+.primaryCard strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.primaryCard p {
+  margin: 6px 0 0;
+  color: #667a95;
+  line-height: 1.45;
+  font-size: 0.9rem;
+}
+
+.recent {
+  margin-top: 12px;
+}
+
+.caption {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #8090a8;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.recentList {
+  display: grid;
+  gap: 8px;
+}
+
+.recentItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #fbfcff;
+  border: 1px solid #e7eef8;
+}
+
+.recentText {
+  color: #30435d;
+  font-size: 0.88rem;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.idle {
+  background: #edf1f8;
+  color: #60708b;
+}
+
+.pending {
+  background: #fff6e6;
+  color: #b36a11;
+}
+
+.running {
+  background: #e7efff;
+  color: #3560ef;
+}
+
+.success {
+  background: #e9f8ef;
+  color: #1c8a53;
+}
+
+.failed {
+  background: #fdeceb;
+  color: #c0392b;
+}

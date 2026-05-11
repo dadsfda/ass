@@ -1,0 +1,51 @@
+spring:
+  profiles:
+    active: local
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+  ai:
+    tools:
+      observation:
+        include-content: true
+    dashscope:
+      api-key: ${AI_DASHSCOPE_API_KEY:}
+      chat:
+        options:
+          model: ${AI_CHAT_MODEL:qwen3.5-plus}
+          temperature: ${AI_CHAT_TEMPERATURE:0.7}
+    mcp:
+      client:
+        request-timeout: 25s
+        stdio:
+          servers-configuration: classpath:/mcp-servers.json
+    vectorstore:
+      pinecone:
+        api-key: ${PINECONE_API_KEY:}
+        index-name: ${PINECONE_INDEX:asstset}
+        namespace: ${PINECONE_NAMESPACE:test-rag}
+        content-field-name: content
+        distance-metadata-field-name: distance
+        server-side-timeout: 15s
+        environment: ${PINECONE_ENVIRONMENT:us-west1-gcp}
+
+server:
+  port: 8080
+  servlet:
+    encoding:
+      enabled: true
+      force: true
+      charset: UTF-8
+
+searchapi:
+  api-key: ${SEARCHAPI_API_KEY:}
+  base-url: ${SEARCHAPI_BASE_URL:https://www.searchapi.io}
+
+assistant:
+  react:
+    max-rounds: ${ASSISTANT_REACT_MAX_ROUNDS:6}
+    max-rounds-per-step: ${ASSISTANT_REACT_MAX_ROUNDS_PER_STEP:3}
+  task-execution:
+    network-tools-enabled: ${ASSISTANT_TASK_EXECUTION_NETWORK_TOOLS_ENABLED:false}

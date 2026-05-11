@@ -1,0 +1,45 @@
+.panel {
+  padding: 20px;
+  border-radius: 24px;
+  border: 1px solid rgba(20, 17, 15, 0.12);
+  background: rgba(255, 251, 245, 0.88);
+}
+
+.panel h2 {
+  margin: 0 0 14px;
+}
+
+.document {
+  margin: 0;
+  padding: 16px;
+  min-height: 220px;
+  border-radius: 18px;
+  background: rgba(20, 17, 15, 0.05);
+  white-space: pre-wrap;
+  line-height: 1.62;
+  overflow: auto;
+}
+
+.pdfRow {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.pdfRow span {
+  color: var(--ink-soft);
+}
+
+.pdfRow code {
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(20, 17, 15, 0.06);
+  word-break: break-all;
+}
+
+.empty {
+  margin: 0;
+  color: var(--ink-soft);
+}

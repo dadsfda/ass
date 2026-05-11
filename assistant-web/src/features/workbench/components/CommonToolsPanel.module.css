@@ -1,0 +1,73 @@
+.panel {
+  padding: 14px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #dce5f4;
+  box-shadow: 0 8px 24px rgba(42, 70, 130, 0.05);
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 1.02rem;
+}
+
+.grid {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.card {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  padding: 10px 8px;
+  border-radius: 14px;
+  background: #f8faff;
+  border: 1px solid transparent;
+  cursor: default;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: #e9efff;
+  color: #3f5de0;
+  font-weight: 800;
+}
+
+.card strong {
+  font-size: 0.84rem;
+  text-align: center;
+  color: #30435d;
+}
+
+.statusText,
+.meta {
+  font-size: 0.72rem;
+  color: #64748b;
+}
+
+.running {
+  border-color: #7dd3fc;
+}
+
+.success {
+  border-color: #86efac;
+}
+
+.failed {
+  border-color: #fca5a5;
+}
+
+.error {
+  margin: 0;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: #b42318;
+  text-align: center;
+}

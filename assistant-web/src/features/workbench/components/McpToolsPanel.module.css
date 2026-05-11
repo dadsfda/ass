@@ -1,0 +1,62 @@
+.panel {
+  padding: 18px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #dce5f6;
+  box-shadow: 0 20px 40px rgba(42, 70, 130, 0.08);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.header h3 {
+  margin: 0;
+}
+
+.header button {
+  padding: 8px 12px;
+  border: 0;
+  background: transparent;
+  color: #6c7b92;
+}
+
+.grid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.card {
+  padding: 14px 12px;
+  border-radius: 18px;
+  background: #f7f9fe;
+  text-align: center;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 10px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #eef3ff, #dfe7ff);
+  color: #4b5ef0;
+  font-weight: 700;
+}
+
+.card strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.card p {
+  margin: 0;
+  color: #70809a;
+  font-size: 0.86rem;
+}

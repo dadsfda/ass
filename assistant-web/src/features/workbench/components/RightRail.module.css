@@ -1,0 +1,9 @@
+.rail {
+  min-height: 0;
+  overflow-y: auto;
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  padding: 8px 4px 8px 0;
+  opacity: 0.92;
+}

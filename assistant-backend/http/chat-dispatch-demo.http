@@ -1,0 +1,17 @@
+### 主秘书统一入口联调示例
+POST http://localhost:8080/api/chat/dispatch
+Content-Type: application/json
+
+{
+  "message": "帮我介绍一下你自己，并说明你会如何在实时问题和知识库问题之间选择处理方式。",
+  "conversationId": "real-test-001"
+}
+
+### 工具场景示例
+POST http://localhost:8080/api/chat/dispatch
+Content-Type: application/json
+
+{
+  "message": "今天杭州天气怎么样",
+  "conversationId": "tool-demo-001"
+}

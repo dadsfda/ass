@@ -1,0 +1,76 @@
+.panel {
+  padding: 14px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #dce5f4;
+  box-shadow: 0 8px 24px rgba(42, 70, 130, 0.05);
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 1.02rem;
+}
+
+.list {
+  margin-top: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #f8faff;
+}
+
+.type {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 36px;
+  border-radius: 12px;
+  background: #e9efff;
+  color: #4563df;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.copy {
+  min-width: 0;
+}
+
+.copy strong {
+  display: block;
+  color: #2d3f59;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.copy p {
+  margin: 4px 0 0;
+  color: #7d8ba3;
+  font-size: 0.84rem;
+}
+
+.deleteButton {
+  min-width: 44px;
+  padding: 6px 8px;
+  border: 1px solid #d9e2f2;
+  border-radius: 10px;
+  background: #fff;
+  color: #66758c;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.deleteButton:hover {
+  border-color: #f0b7bd;
+  color: #b34350;
+  background: #fff5f6;
+}

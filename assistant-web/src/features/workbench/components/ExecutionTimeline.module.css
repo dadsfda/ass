@@ -1,0 +1,49 @@
+.panel {
+  padding: 20px;
+  border-radius: 24px;
+  border: 1px solid rgba(20, 17, 15, 0.12);
+  background: rgba(255, 251, 245, 0.88);
+}
+
+.panel h2 {
+  margin: 0 0 14px;
+}
+
+.timeline {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline li {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 18px;
+  background: rgba(20, 17, 15, 0.04);
+}
+
+.badge {
+  align-self: start;
+  padding: 8px 10px;
+  border-radius: 999px;
+  background: rgba(154, 52, 18, 0.12);
+  color: var(--accent);
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.timeline p {
+  margin: 8px 0 0;
+  color: var(--ink-soft);
+  line-height: 1.58;
+  white-space: pre-wrap;
+}
+
+.empty {
+  margin: 0;
+  color: var(--ink-soft);
+}

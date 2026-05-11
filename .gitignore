@@ -1,0 +1,28 @@
+# 本地工具与临时目录
+/.agent-browser/
+/.claude/
+/.tools/
+/__remote_resume_bullets/
+
+# 本地笔记
+/ass.md
+/resume-project-summary.md
+
+# 后端构建与日志
+/assistant-backend/target/
+/assistant-backend/generated/
+/assistant-backend/*.log
+
+# 前端依赖、构建产物与本地调试文件
+/assistant-web/node_modules/
+/assistant-web/dist/
+/assistant-web/*.log
+/assistant-web/*.png
+/assistant-web/tsconfig.tsbuildinfo
+
+# 通用 IDE / 系统文件
+/.idea/
+/.vscode/
+*.swp
+Thumbs.db
+.DS_Store

@@ -1,0 +1,50 @@
+:root {
+  --page-bg: #edf2fb;
+  --surface: rgba(255, 255, 255, 0.92);
+  --surface-border: #dce5f6;
+  --sidebar-bg-start: #0f2347;
+  --sidebar-bg-end: #0d1a37;
+  --accent-start: #5073ff;
+  --accent-end: #5a46f5;
+  --text-main: #132238;
+  --text-subtle: #6d7f97;
+  --success: #23b26d;
+  --warning: #b36a11;
+  --danger: #b42318;
+  font-size: 16px;
+  font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+  color: var(--text-main);
+  background: var(--page-bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  height: 100%;
+  min-width: 320px;
+  background: var(--page-bg);
+  overflow: hidden;
+}
+
+body,
+button,
+input,
+textarea {
+  font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  height: 100%;
+}
